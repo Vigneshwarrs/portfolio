@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vigneshwaran S – .NET Developer (C#, ASP.NET Core, Azure)</title>
+<meta name="description" content=".NET developer with 1.5+ years building enterprise ASP.NET applications and an offline-first Windows POS. C#, ASP.NET Core, Web API, EF Core, SQL Server, Azure. Open to remote roles.">
+<meta name="theme-color" content="#070a12">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vigneshwaran S – .NET Developer (C#, ASP.NET Core, Azure)">
+<meta property="og:description" content="Enterprise ASP.NET and offline-first .NET MAUI. 50+ production defects resolved. Open to remote roles.">
+<!-- For link previews add: <meta property="og:image" content="https://YOUR-DOMAIN/og.png"> (1200x630, absolute URL) -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23070a12'/%3E%3Ctext x='50' y='70' font-size='58' font-family='sans-serif' font-weight='800' fill='%23ffb27a' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Vigneshwaran S","jobTitle":".NET Developer","email":"mailto:vigneshwarrsk@gmail.com","telephone":"+917826068853","address":{"@type":"PostalAddress","addressLocality":"Madurai","addressCountry":"IN"},"worksFor":{"@type":"Organization","name":"Elroi Software Solutions"},"alumniOf":"Karpagam College of Engineering","sameAs":["https://github.com/Vigneshwarrs","https://www.linkedin.com/in/vigneshwarrs"],"knowsAbout":["C#","ASP.NET Core","ASP.NET MVC","Web API","Entity Framework Core","SQL Server","Azure","NET MAUI","MongoDB","Express.js","React","Node.js"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070a12;--tx:#f5f2ee;--mute:#b4bacb;--glass:rgba(14,18,30,.86);--line:rgba(255,255,255,.13);--a:#ffb27a;--g:linear-gradient(92deg,#fff 0%,#ffd2b0 45%,#ff8fb8 100%);--ease:cubic-bezier(.2,.8,.2,1);color-scheme:dark;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{margin:0;background:radial-gradient(120% 80% at 50% 0%,#1b2140 0%,#070a12 70%);color:var(--tx);font:400 17px/1.65 'Plus Jakarta Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.no3d #gl,.quick #gl{display:none}
+main{position:relative;z-index:1}
+h1,h2,h3{margin:0;font-weight:800;letter-spacing:-.035em;line-height:1.05}
+h1{font-size:clamp(2.8rem,9vw,7rem)}
+h2{font-size:clamp(2rem,4.4vw,3.2rem);margin-bottom:.5em;background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+h3{font-size:1.1rem;letter-spacing:-.01em;line-height:1.3;margin-bottom:.3em}
+p{margin:0 0 1em;color:var(--mute)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--a);outline-offset:3px;border-radius:8px}
+.skip{position:fixed;left:1rem;top:-4rem;z-index:30;background:var(--tx);color:#10131c;padding:.6rem 1rem;border-radius:10px;font-weight:700}
+.skip:focus{top:1rem}
+.bar{position:fixed;left:0;top:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--g);z-index:20}
+header{position:fixed;top:calc(.9rem + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);z-index:10;display:flex;align-items:center;gap:.3rem;padding:.4rem .45rem .4rem 1.2rem;background:var(--glass);border:1px solid var(--line);border-radius:999px;backdrop-filter:blur(22px) saturate(170%);-webkit-backdrop-filter:blur(22px) saturate(170%);max-width:94vw}
+header b{font-weight:700;margin-right:.5rem;white-space:nowrap}
+header a,header button{font-family:inherit;font-size:.9rem;font-weight:500;text-decoration:none;padding:.4rem .8rem;border-radius:999px;color:var(--mute);background:none;border:0;cursor:pointer;transition:color .3s,background .3s;white-space:nowrap}
+header a:hover,header button:hover{color:var(--tx)}
+header a.on{color:var(--tx);background:rgba(255,255,255,.1)}
+header a.cta{background:var(--tx);color:#10131c;font-weight:700}
+header button{border:1px solid var(--line)}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:12vh 6vw 7rem;position:relative}
+#hc{will-change:transform,opacity}
+.status{display:inline-flex;align-items:center;gap:.55rem;font-size:.88rem;padding:.35rem .9rem;border:1px solid var(--line);border-radius:999px;background:var(--glass);margin-bottom:1.4rem}
+.status i{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.wd{display:inline-block;white-space:nowrap}
+.m{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.12em}
+.ch{display:inline-block;transform:translateY(115%);animation:up 1s var(--ease) forwards;animation-delay:calc(var(--i)*45ms + .25s)}
+@keyframes up{to{transform:none}}
+.sub{font-size:clamp(1.1rem,2.2vw,1.5rem);color:var(--tx);max-width:34ch;margin:1.1rem auto 1.2rem;line-height:1.35}
+.proof{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;padding:0;margin:0 0 1.8rem}
+.proof li{font-size:.88rem;padding:.25rem .85rem;border-radius:999px;background:rgba(255,255,255,.08)}
+.meta{font-size:.88rem;margin:1.4rem 0 0}
+.row{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:center}
+.btn{display:inline-block;padding:.85rem 1.5rem;border-radius:999px;font-weight:700;text-decoration:none;background:var(--tx);color:#10131c;transition:transform .35s var(--ease),background .2s;border:0}
+.btn:hover{transform:translateY(-2px) scale(1.04)}
+.btn.o{background:rgba(255,255,255,.08);color:var(--tx);border:1px solid var(--line)}
+.btn.o:hover{background:rgba(255,255,255,.15)}
+.btn[hidden]{display:none}
+.hint{position:absolute;bottom:calc(1.5rem + env(safe-area-inset-bottom,0px));left:0;right:0;text-align:center;font-size:.85rem;color:var(--mute);padding:0 1rem}
+.hint .mob{display:none}.hint kbd{background:rgba(255,255,255,.08);border:1px solid var(--line);padding:.05rem .4rem;border-radius:6px;font:inherit;font-size:.85em}
+.sec{min-height:100vh;display:flex;align-items:center;padding:6rem 7vw}
+.sec.r{justify-content:flex-end}
+.card{width:min(580px,100%);padding:clamp(1.4rem,3vw,2.3rem);background:var(--glass);border:1px solid var(--line);border-radius:30px;backdrop-filter:blur(24px) saturate(160%);-webkit-backdrop-filter:blur(24px) saturate(160%)}
+.grid{display:grid;gap:1.2rem}
+.item{padding-top:1.1rem;border-top:1px solid var(--line)}.item:first-child{border-top:0;padding-top:0}
+.item p{font-size:.97rem;margin-bottom:.6em}
+.top{display:flex;gap:.6rem;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+.tag{font-size:.74rem;padding:.1rem .6rem;border-radius:999px;border:1px solid var(--a);color:var(--a)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;margin:.3rem 0 .4rem}
+.chips span{font-size:.82rem;padding:.2rem .75rem;border-radius:999px;background:rgba(255,255,255,.09)}
+.card.in .chips span{animation:pop .6s cubic-bezier(.2,.9,.3,1.3) both;animation-delay:calc(var(--n,0)*45ms + .35s)}
+@keyframes pop{from{opacity:0;transform:scale(.6)}}
+details{margin-top:.4rem}
+summary{cursor:pointer;color:var(--a);font-size:.92rem;font-weight:500}
+details p{margin:.6em 0 0}
+.date{font-size:.8rem;color:var(--mute);white-space:nowrap}ul.pts,details ul{margin:.4em 0 0;padding-left:1.1rem;color:var(--mute);font-size:.95rem}ul.pts li,details li{margin-bottom:.45em}ul.pts b,details b{color:var(--tx);font-weight:600}.tl{margin-bottom:.3rem}.tl{border-left:2px solid var(--a);padding-left:1.1rem}
+.rv{opacity:0;transform:translateY(40px) scale(.985);filter:blur(10px);transition:opacity 1s var(--ease),transform 1s var(--ease),filter 1s var(--ease)}
+.rv.in{opacity:1;transform:none;filter:none}
+.quick .sec,.quick .hero{min-height:0}.quick .hero{padding:7rem 6vw 3rem}.quick .sec{padding:2rem 6vw}.quick .sec,.quick .sec.r{justify-content:center}.quick .hint{display:none}
+.quick body,.quick{background:#0a0d17}
+@media(max-width:900px){.sec,.sec.r{align-items:flex-end;justify-content:center;padding:5rem 4vw 3rem}header a:not(.cta){display:none}.hint .desk{display:none}.hint .mob{display:inline}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{transition:none;transform:none;filter:none;opacity:1}.ch{animation:none;transform:none}.status i{animation:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#about">Skip to content</a>
+<div class="bar" id="bar" aria-hidden="true"></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<header>
+ <b>Vigneshwaran S</b>
+ <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a>
+ <button type="button" id="mode" aria-pressed="false">Quick view</button>
+ <a class="cta" href="#contact">Contact</a>
+</header>
+<main>
+ <section class="hero" id="home"><div id="hc">
+  <span class="status"><i></i>Open to remote .NET roles</span>
+  <h1 id="name">Vigneshwaran S</h1>
+  <p class="sub rv">.NET developer building enterprise web apps and offline-first desktop systems.</p>
+  <ul class="proof rv"><li>1.5+ years professional</li><li>50+ production defects resolved</li><li>Catalog load: 5 min → 5 s</li></ul>
+  <div class="row rv"><a class="btn" href="#contact">Contact me</a><a class="btn o" href="https://github.com/Vigneshwarrs" rel="noopener">GitHub</a><a class="btn o" href="https://www.linkedin.com/in/vigneshwarrs" rel="noopener">LinkedIn</a></div>
+  <p class="meta rv">Madurai, India · IST (UTC+5:30) · Open to remote roles with US and EU teams</p>
+ </div>
+ <div class="hint"><span class="desk">Scroll for the tour · drive the car with <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> · or use Quick view</span><span class="mob">Scroll to explore</span></div>
+ </section>
+
+ <section class="sec" id="about"><div class="card rv">
+  <h2>About</h2>
+  <p>I’m a .NET developer with 1.5+ years of professional experience building and maintaining enterprise web applications and an offline-first Windows desktop system in C#, ASP.NET Core/MVC, Web API, EF Core and SQL Server.</p>
+  <p>At Elroi I resolved 50+ production defects on a loan-servicing platform of 20+ applications, closed a security gap (XSS fix, RBAC, token-based API validation), and cut load time on a 100K+ record catalog from 5 minutes to 5 seconds.</p>
+  <p>Open to remote .NET roles with teams in the US and EU.</p>
+ </div></section>
+
+ <section class="sec r" id="skills"><div class="card rv">
+  <h2>Skills</h2>
+  <div class="grid">
+   <div class="item"><h3>Languages and backend</h3><div class="chips"><span>C#</span><span>ASP.NET Core</span><span>ASP.NET MVC</span><span>Web API (REST)</span><span>EF Core</span><span>LINQ</span><span>.NET MAUI</span></div></div>
+   <div class="item"><h3>Data</h3><div class="chips"><span>SQL Server</span><span>Stored procedures</span><span>Recursive CTEs</span><span>SQLite</span></div></div>
+   <div class="item"><h3>Cloud and DevOps</h3><div class="chips"><span>Azure Storage</span><span>Azure WebJobs</span><span>Azure DevOps</span><span>Git</span><span>TFS</span><span>MSIX</span></div></div>
+   <div class="item"><h3>Architecture and practice</h3><div class="chips"><span>MVVM</span><span>SOLID</span><span>Layered architecture</span><span>Offline-first sync</span><span>RBAC</span><span>Caching</span><span>Swagger/OpenAPI</span><span>Postman</span></div></div>
+   <div class="item"><h3>Frontend</h3><div class="chips"><span>React.js</span><span>TypeScript</span><span>JavaScript</span><span>Bootstrap</span></div></div>
+   <div class="item"><h3>MERN stack</h3><div class="chips"><span>MongoDB</span><span>Express.js</span><span>React.js</span><span>Node.js</span><span>GUVI certification</span></div></div>
+  </div>
+ </div></section>
+
+ <section class="sec" id="projects"><div class="card rv">
+  <h2>Projects</h2>
+  <div class="grid">
+   <article class="item">
+    <div class="top"><h3>AbacuX POS</h3><span class="date">Apr – Sep 2026</span></div>
+    <p>Offline-first Windows POS app. I owned the end-to-end architecture: a clean 4-layer design (UI, business logic, API, data) with MVVM, SOLID and SQLite/EF Core local persistence.</p>
+    <div class="chips"><span>.NET MAUI</span><span>SQLite</span><span>EF Core</span><span>ASP.NET Core Web API</span><span>MVVM</span></div>
+    <details><summary>What I built and the results</summary>
+     <ul>
+      <li><b>Sync:</b> bidirectional local ↔ cloud sync for products, customers and invoices, with ID mapping and timeout deduplication.</li>
+      <li><b>Performance:</b> product-catalog load cut from 5 min to 5 s (100K+ records) with application-level caching and batched SQLite retrieval; Customers memory growth reduced from ~550 MB to ~275 MB in long sessions.</li>
+      <li><b>Security and APIs:</b> ASP.NET Core Web API wrappers over legacy PHP endpoints, secured with dual-key validation (secret key + access token).</li>
+      <li><b>Business flow:</b> Delivery Challan → POS invoice conversion with automated inventory adjustment and FIFO / serial-batch traceability.</li>
+      <li><b>Printing and updates:</b> customizable Scriban thermal and A4 templates with network printer routing, and MSIX packaging that preserves local SQLite data across updates.</li>
+     </ul>
+    </details>
+   </article>
+   <article class="item">
+    <div class="top"><h3>Student Application Management System</h3><span class="date">Apr – Jul 2025</span></div>
+    <p>Web system for managing student applications across multiple subjects, with role-based sign-in for Admin and Student users.</p>
+    <div class="chips"><span>ASP.NET MVC</span><span>C#</span><span>SQL Server</span><span>REST endpoints</span></div>
+    <details><summary>Details</summary><ul><li>Normalized database schema and stored procedures.</li><li>RESTful endpoints and role-based authentication.</li></ul></details>
+   </article>
+   <article class="item">
+    <div class="top"><h3>More work</h3></div>
+    <p>Code and experiments are on <a href="https://github.com/Vigneshwarrs" rel="noopener" style="color:var(--a)">GitHub</a>.</p>
+   </article>
+  </div>
+ </div></section>
+
+ <section class="sec r" id="experience"><div class="card rv">
+  <h2>Experience</h2>
+  <div class="grid">
+   <div class="tl"><div class="top"><h3>Junior .NET Developer · Elroi Software Solutions</h3><span class="date">Jul 2025 – Present</span></div>
+    <ul class="pts">
+     <li>Core contributor to <b>ServiceMac</b>, a loan-servicing platform of 20+ integrated ASP.NET MVC apps. Resolved <b>50+ production issues</b> through root-cause analysis and supported stable DEV → QA → release cycles on Azure DevOps, Git and TFS.</li>
+     <li>Built document-processing pipelines on <b>Azure Storage, WebJob ingestion and event-driven cache refresh</b>.</li>
+     <li>Refactored iterative SQL Server queries into <b>recursive CTE stored procedures</b>, speeding up queue-summary retrieval.</li>
+     <li>Fixed an <b>XSS/HTML-encoding vulnerability</b>, added <b>RBAC</b> document-type permissions, and built <b>centralized audit-trail logging</b> across 4 enterprise portals.</li>
+    </ul></div>
+   <div class="tl"><div class="top"><h3>Software Developer Intern · Elroi</h3><span class="date">Apr – Jul 2025</span></div>
+    <p>Built the Student Application Management System in ASP.NET MVC, C# and SQL Server.</p></div>
+   <div class="tl"><div class="top"><h3>Freelance Web Developer and Upskilling</h3><span class="date">Apr 2023 – Mar 2025</span></div>
+    <p>Delivered freelance web projects and completed a full-stack MERN development program (GUVI), strengthening API design, authentication and database fundamentals.</p></div>
+   <div class="tl"><div class="top"><h3>Project Trainee · Zoho Corporation</h3><span class="date">Aug 2022 – Apr 2023</span></div>
+    <p>Built responsive React.js UI modules and integrated REST APIs in an Agile product team; took part in code reviews and structured testing. Earlier a Summer Intern at Zoho (Apr – Jul 2022).</p></div>
+   <div class="tl"><div class="top"><h3>B.Tech, Information Technology · Karpagam College of Engineering</h3><span class="date">2019 – 2023</span></div>
+    <p>CGPA 9.0 / 10.</p></div>
+   <div class="tl"><div class="top"><h3>Full Stack Development (MERN) · GUVI</h3><span class="date">Certification</span></div>
+    <p>Completed a full-stack program covering MongoDB, Express.js, React.js and Node.js.</p><!-- TODO: add your certificate link here, e.g. <p><a href="CERT-URL" rel="noopener" style="color:var(--a)">View certificate</a></p> --></div>
+  </div>
+ </div></section>
+
+ <section class="sec" id="contact"><div class="card rv">
+  <h2>Let’s build something.</h2>
+  <p>Looking for remote .NET developer roles. The fastest way to reach me is email or a call.</p>
+  <div class="row" style="justify-content:flex-start">
+   <a class="btn" href="mailto:vigneshwarrsk@gmail.com">Email me</a>
+   <a class="btn o" href="tel:+917826068853">+91 78260 68853</a>
+   <a class="btn o" href="https://wa.me/917826068853" rel="noopener">WhatsApp</a>
+   <a class="btn o" href="https://www.linkedin.com/in/vigneshwarrs" rel="noopener">LinkedIn</a>
+   <a class="btn o" href="https://github.com/Vigneshwarrs" rel="noopener">GitHub</a>
+   <!-- When your résumé PDF is ready: put it next to this file as resume.pdf and delete the word "hidden" -->
+   <a class="btn o" id="resume" href="resume.pdf" download>Résumé (PDF)</a>
+  </div>
+ </div></section>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,root=document.documentElement;
+/* hero name: masked letter-by-letter rise */
+const nm=$('#name'),txt=nm.textContent.trim();nm.setAttribute('aria-label',txt);let ci=0;
+nm.innerHTML=txt.split(' ').map(w=>'<span class="wd" aria-hidden="true">'+[...w].map(c=>`<span class="m"><span class="ch" style="--i:${ci++}">${c}</span></span>`).join('')+'</span>').join(' ');
+/* reveal on scroll, staggered */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+$$('.rv').forEach(el=>{el.style.transitionDelay=([...el.parentNode.children].indexOf(el)%5)*90+'ms';io.observe(el)});
+$$('.chips').forEach(c=>[...c.children].forEach((s,i)=>s.style.setProperty('--n',i)));
+const secs=$$('main > section'),links=$$('header a:not(.cta)'),bar=$('#bar'),hc=$('#hc');
+let centers=[];const measure=()=>{centers=secs.map(s=>s.offsetTop+s.offsetHeight/2)};
+addEventListener('load',measure);addEventListener('resize',measure);if(document.fonts)document.fonts.ready.then(measure);measure();
+function chapter(){const y=scrollY+innerHeight/2,n=centers.length;if(y<=centers[0])return 0;let i=0;while(i<n-1&&y>=centers[i+1])i++;return i>=n-1?n-1:i+(y-centers[i])/(centers[i+1]-centers[i])}
+addEventListener('scroll',()=>{const m=root.scrollHeight-innerHeight;bar.style.transform='scaleX('+(m>0?scrollY/m:0)+')';
+ const p=Math.min(1,scrollY/(innerHeight*.6));if(!reduce){hc.style.opacity=1-p;hc.style.transform=`translateY(${p*-50}px) scale(${1-p*.06})`}
+ const i=Math.round(chapter());links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+(secs[i]||{}).id))},{passive:true});
+/* quick view: plain fast page for recruiters */
+const mode=$('#mode');mode.addEventListener('click',()=>{const q=root.classList.toggle('quick');mode.setAttribute('aria-pressed',q);mode.textContent=q?'Tour mode':'Quick view';setTimeout(measure,50);scrollTo(0,0)});
+
+/* ---- 3D world ---- */
+try{
+if(typeof THREE==='undefined')throw 0;
+const R=new THREE.WebGLRenderer({canvas:$('#gl'),antialias:true});
+R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;R.outputEncoding=THREE.sRGBEncoding;R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.05;
+const S=new THREE.Scene();S.background=new THREE.Color(0x070a12);S.fog=new THREE.Fog(0x070a12,38,110);
+const W=new THREE.Group();S.add(W);
+const C=new THREE.PerspectiveCamera(45,1,.1,300);
+S.add(new THREE.HemisphereLight(0x9bb0ff,0x1a1224,.7));
+const sun=new THREE.DirectionalLight(0xffe0c0,1.5);sun.position.set(-14,22,12);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);
+Object.assign(sun.shadow.camera,{left:-20,right:20,top:20,bottom:-20,near:1,far:70});sun.shadow.bias=-.0005;S.add(sun);
+const M=(c,o)=>new THREE.MeshStandardMaterial(Object.assign({color:c,roughness:.72,metalness:.05,flatShading:true},o));
+const sh=m=>{m.castShadow=m.receiveShadow=true;return m};
+const bx=(P,w,h,d,c,x,y,z,o)=>{const m=sh(new THREE.Mesh(new THREE.BoxGeometry(w,h,d),M(c,o)));m.position.set(x,y,z);P.add(m);return m};
+const cy=(P,rt,rb,h,c,x,y,z,o)=>{const m=sh(new THREE.Mesh(new THREE.CylinderGeometry(rt,rb,h,18),M(c,o)));m.position.set(x,y,z);P.add(m);return m};
+const cn=(P,r,h,c,x,y,z,seg)=>{const m=sh(new THREE.Mesh(new THREE.ConeGeometry(r,h,seg||8),M(c)));m.position.set(x,y,z);P.add(m);return m};
+cy(W,14,14.6,1,0x222b44,0,-.5,0);
+const road=new THREE.Mesh(new THREE.RingGeometry(10.4,12.4,72),M(0x141a2b,{flatShading:false}));road.rotation.x=-Math.PI/2;road.position.y=.02;road.receiveShadow=true;W.add(road);
+const POS=[],POG=[];
+const poi=(deg,acc)=>{const a=deg*Math.PI/180,g=new THREE.Group();g.position.set(6*Math.cos(a),0,6*Math.sin(a));g.rotation.y=Math.atan2(Math.cos(a),Math.sin(a));W.add(g);
+ const ring=new THREE.Mesh(new THREE.RingGeometry(2.8,3.1,56),new THREE.MeshBasicMaterial({color:acc,transparent:true,opacity:0,side:THREE.DoubleSide}));ring.rotation.x=-Math.PI/2;ring.position.set(g.position.x,.07,g.position.z);W.add(ring);
+ g.userData.ring=ring;POS.push(g.position);POG.push(g);return g};
+/* about: cabin */
+let g=poi(200,0x7dd3fc);
+bx(g,3,2.2,2.6,0xe8d6c0,0,1.1,0);cn(g,2.7,1.7,0xe0644d,0,3.05,0,4).rotation.y=Math.PI/4;bx(g,.7,1.3,.1,0x5a3d2b,-.6,.65,1.32);
+const win=bx(g,.8,.7,.1,0xffd27a,.8,1.3,1.32,{emissive:0xffb347,emissiveIntensity:1.3});bx(g,.45,.9,.45,0xb9a58f,-.9,3.3,-.5);
+/* skills: blocks */
+g=poi(270,0x86efac);
+const blocks=[[-1.1,.5,0x7c5cff],[0,.5,0x22d3ee],[1.1,.5,0x34d399],[-.55,1.55,0xffb454],[.55,1.55,0xf472b6],[0,2.6,0x60a5fa]].map((b,i)=>{const m=bx(g,1,1,1,b[2],b[0],b[1],0,{roughness:.4});m.rotation.y=(i%3-1)*.12;m.userData.y=b[1];return m});
+/* projects: desk with scrolling code on screen */
+g=poi(340,0xf0abfc);
+bx(g,3.8,.16,1.7,0xb98b5e,0,1,0);[[-1.7,-.7],[1.7,-.7],[-1.7,.7],[1.7,.7]].forEach(p=>bx(g,.14,1,.14,0x6b4a2e,p[0],.5,p[1]));
+bx(g,2.2,1.3,.1,0x10131c,0,2.05,-.4);bx(g,.2,.5,.2,0x10131c,0,1.3,-.4);bx(g,1.2,.06,.4,0x2a3042,0,1.1,.4);
+const cv=document.createElement('canvas');cv.width=256;cv.height=512;const cx=cv.getContext('2d');cx.fillStyle='#0d1424';cx.fillRect(0,0,256,512);
+const pal=['#7c5cff','#5eead4','#ffb454','#f472b6','#60a5fa'];for(let i=0;i<32;i++){let x=10+((i*7)%4)*14;for(let j=0;j<3;j++){const w=18+((i*37+j*53)%56);cx.fillStyle=pal[(i+j)%5];cx.fillRect(x,6+i*15.5,w,7);x+=w+7}}
+const tex=new THREE.CanvasTexture(cv);tex.wrapT=THREE.RepeatWrapping;tex.repeat.set(1,.3);
+const scr=new THREE.Mesh(new THREE.PlaneGeometry(2,1.1),new THREE.MeshBasicMaterial({map:tex}));scr.position.set(0,2.05,-.34);g.add(scr);
+/* experience: stairs and waving flag */
+g=poi(60,0xfda4af);
+[0xffd29a,0xffb27a,0xff8f7a,0xff6f8f].forEach((c,i)=>bx(g,1.15,.55*(i+1),1.5,c,-1.75+i*1.15,.275*(i+1),0));
+cy(g,.04,.04,1.8,0xeeeeee,1.4,3.1,0);const flag=bx(g,.9,.55,.05,0xff5f6d,1.85,3.7,0);
+/* contact: mailbox and lamp */
+g=poi(130,0xfde68a);
+bx(g,.22,1.7,.22,0x6b4a2e,0,.85,0);bx(g,1.1,.7,1.3,0xff5f6d,0,1.95,0);cy(g,.55,.55,1.3,0xff5f6d,0,2.3,0).rotation.x=Math.PI/2;bx(g,.08,.5,.05,0xffd27a,.6,2.2,0,{emissive:0xffb347,emissiveIntensity:1});
+cy(g,.05,.05,2.6,0x2a3042,-1.8,1.3,0);const bulb=sh(new THREE.Mesh(new THREE.SphereGeometry(.22,12,10),new THREE.MeshBasicMaterial({color:0xffe2a8})));bulb.position.set(-1.8,2.7,0);g.add(bulb);
+const lamp=new THREE.PointLight(0xffc27a,1.6,9);lamp.position.copy(bulb.position);g.add(lamp);
+/* trees */
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+for(let n=0,t=0;n<16&&t<200;t++){const a=rnd()*6.283,r=1+rnd()*8.2,x=r*Math.cos(a),z=r*Math.sin(a);if(POS.some(p=>Math.hypot(p.x-x,p.z-z)<3.8))continue;n++;
+ const T=new THREE.Group();T.position.set(x,0,z);T.scale.setScalar(.8+rnd()*.7);W.add(T);cy(T,.14,.18,.8,0x6b4a2e,0,.4,0);cn(T,.9,1.6,0x2f7d6d,0,1.5,0);cn(T,.65,1.3,0x3da58a,0,2.3,0)}
+/* stars and fireflies */
+const pts=(n,f,size,c,op)=>{const a=new Float32Array(n*3);for(let i=0;i<n;i++){const p=f();a[i*3]=p[0];a[i*3+1]=p[1];a[i*3+2]=p[2]}const ge=new THREE.BufferGeometry();ge.setAttribute('position',new THREE.BufferAttribute(a,3));const o=new THREE.Points(ge,new THREE.PointsMaterial({size,color:c,transparent:true,opacity:op,fog:false}));S.add(o);return o};
+const stars=pts(700,()=>{const u=Math.random()*6.283,v=Math.acos(Math.random()*1.5-.5),r=110;return[r*Math.sin(v)*Math.cos(u),r*Math.cos(v),r*Math.sin(v)*Math.sin(u)]},.5,0xffffff,.8);
+const flies=pts(90,()=>{const u=Math.random()*6.283,r=Math.random()*13;return[r*Math.cos(u),1+Math.random()*6,r*Math.sin(u)]},.14,0xffd9a0,.9);
+/* car: W A S D */
+const car=new THREE.Group();W.add(car);bx(car,1.6,.5,.85,0xff5f6d,0,.45,0);bx(car,.8,.42,.75,0xffe7e0,-.1,.9,0);
+[[.5,.43],[.5,-.43],[-.5,.43],[-.5,-.43]].forEach(w=>{cy(car,.22,.22,.2,0x0b0c10,w[0],.22,w[1]).rotation.x=Math.PI/2});
+bx(car,.06,.12,.2,0xfff1c0,.82,.5,.25,{emissive:0xffe9a0,emissiveIntensity:2});bx(car,.06,.12,.2,0xfff1c0,.82,.5,-.25,{emissive:0xffe9a0,emissiveIntensity:2});
+const st={x:11.4,z:0,h:Math.PI/2,v:0,auto:true,idle:9,a:0,r:11.4};const keys={};
+addEventListener('keydown',e=>{const k=e.key.toLowerCase();if(k==='w'||k==='a'||k==='s'||k==='d'||k==='arrowleft'||k==='arrowright'){keys[k]=1;if(k.startsWith('arrow'))e.preventDefault()}});
+addEventListener('keyup',e=>{delete keys[e.key.toLowerCase()]});
+function drive(dt){const f=(keys.w?1:0)-(keys.s?1:0),t=((keys.a||keys.arrowleft)?1:0)-((keys.d||keys.arrowright)?1:0);
+ if(f||t){st.auto=false;st.idle=0}else st.idle+=dt;
+ if(!st.auto&&st.idle>2.5){st.auto=true;st.a=Math.atan2(st.z,st.x);st.r=Math.hypot(st.x,st.z)}
+ if(st.auto){st.a+=dt*.22*(reduce?.3:1);st.r+=(11.4-st.r)*Math.min(1,dt*2);st.x=st.r*Math.cos(st.a);st.z=st.r*Math.sin(st.a);
+  const th=Math.atan2(-Math.cos(st.a),-Math.sin(st.a));let d=th-st.h;d=Math.atan2(Math.sin(d),Math.cos(d));st.h+=d*Math.min(1,dt*5)}
+ else{st.v+=f*9*dt;st.v*=Math.pow(.15,dt);st.v=Math.max(-4,Math.min(7,st.v));st.h+=t*dt*2.4*Math.min(1,Math.abs(st.v)/2)*(st.v<0?-1:1);
+  st.x+=Math.cos(st.h)*st.v*dt;st.z-=Math.sin(st.h)*st.v*dt;const r=Math.hypot(st.x,st.z);if(r>13.4){st.x*=13.4/r;st.z*=13.4/r;st.v*=.5}}
+ car.position.set(st.x,Math.sin(st.x*3+st.z*3)*.01,st.z);car.rotation.y=st.h}
+/* camera path */
+const KA=[150,200,270,340,420,490],SIDE=[0,-1,1,-1,1,-1];
+const kf=i=>{const wide=innerWidth>900,a=KA[i]*Math.PI/180;if(i===0)return{a,r:wide?27:34,y:wide?16:19,l:new THREE.Vector3(0,wide?-1:-3,0)};
+ const P=POS[i-1],ox=Math.cos(a),oz=Math.sin(a),k=wide?3.6:0;return{a,r:wide?14.5:18,y:wide?5.4:7,l:new THREE.Vector3(P.x+oz*k*SIDE[i],wide?1.4:-1.2,P.z-ox*k*SIDE[i])}};
+function size(){R.setPixelRatio(Math.min(devicePixelRatio,innerWidth<760?1.5:2));R.setSize(innerWidth,innerHeight,false);C.aspect=innerWidth/innerHeight;C.updateProjectionMatrix()}
+addEventListener('resize',size);size();
+let cs=0,mx=0,my=0,sx=0,sy=0,intro=reduce?1:0;addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+const clk=new THREE.Clock(),tmp=new THREE.Vector3();
+(function loop(){requestAnimationFrame(loop);const dt=Math.min(clk.getDelta(),.05),t=clk.elapsedTime;
+ if(document.hidden||root.classList.contains('quick'))return;
+ intro=Math.min(1,intro+dt/2.6);const e=1-Math.pow(1-intro,3),tc=chapter();
+ cs+=(tc-cs)*(1-Math.exp(-dt*5));sx+=(mx-sx)*.05;sy+=(my-sy)*.05;
+ const i=Math.min(Math.floor(cs),KA.length-2),f0=Math.min(cs-i,1),f=f0*f0*(3-2*f0);
+ const A=kf(i),B=kf(i+1),a=A.a+(B.a-A.a)*f+(1-e)*.9,r=(A.r+(B.r-A.r)*f)*(1+(1-e)*.5),y=A.y+(B.y-A.y)*f;
+ C.position.set(r*Math.cos(a)+sx*1.2+Math.sin(t*.3)*.12,y-sy*.6,r*Math.sin(a));tmp.lerpVectors(A.l,B.l,f);C.lookAt(tmp);
+ const fov=45+Math.min(Math.abs(tc-cs)*5,5);if(Math.abs(fov-C.fov)>.01){C.fov+=(fov-C.fov)*.1;C.updateProjectionMatrix()}
+ W.position.y=-(1-e)*9;W.rotation.y=(1-e)*.7;
+ drive(dt);
+ POG.forEach((p,j)=>{const w=Math.max(0,1-Math.abs(cs-(j+1))*1.3);p.scale.setScalar(1+.07*w);p.userData.ring.material.opacity=.55*w;p.userData.ring.rotation.z=t*.3});
+ if(!reduce){const w2=Math.max(0,1-Math.abs(cs-2)*1.3);blocks.forEach((b,k)=>{b.position.y=b.userData.y+Math.sin(t*1.8+k)*.07*w2;b.rotation.y+=dt*(.15+w2*1.2)*(k%2?1:-1)});
+  tex.offset.y-=dt*.06;flag.rotation.y=Math.sin(t*3)*.3;win.material.emissiveIntensity=1.3+Math.sin(t*2.3)*.25;flies.rotation.y=t*.03;stars.rotation.y=t*.004;bulb.scale.setScalar(1+Math.sin(t*3)*.06);lamp.intensity=1.6+Math.sin(t*5)*.12}
+ R.render(S,C)})();
+}catch(err){root.classList.add('no3d')}
+})();
+</script>
+</body>
+</html>
