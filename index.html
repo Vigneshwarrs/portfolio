@@ -1,17 +1,23 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="quick">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Vigneshwaran S – .NET Developer (C#, ASP.NET Core, Azure)</title>
-<meta name="description" content=".NET developer with 1.5+ years building enterprise ASP.NET applications and an offline-first Windows POS. C#, ASP.NET Core, Web API, EF Core, SQL Server, Azure. Open to remote roles.">
+<meta name="description" content=".NET developer with 2+ years building enterprise ASP.NET applications and an offline-first Windows POS. C#, ASP.NET Core, Web API, EF Core, SQL Server, Azure. Open to remote roles.">
 <meta name="theme-color" content="#070a12">
+<link rel="canonical" href="https://vigneshwarrs.github.io/portfolio/">
+<meta property="og:url" content="https://vigneshwarrs.github.io/portfolio/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Vigneshwaran S – .NET Developer (C#, ASP.NET Core, Azure)">
 <meta property="og:description" content="Enterprise ASP.NET and offline-first .NET MAUI. 50+ production defects resolved. Open to remote roles.">
-<!-- For link previews add: <meta property="og:image" content="https://YOUR-DOMAIN/og.png"> (1200x630, absolute URL) -->
+<meta property="og:image" content="https://vigneshwarrs.github.io/portfolio/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://vigneshwarrs.github.io/portfolio/og.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23070a12'/%3E%3Ctext x='50' y='70' font-size='58' font-family='sans-serif' font-weight='800' fill='%23ffb27a' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Vigneshwaran S","jobTitle":".NET Developer","email":"mailto:vigneshwarrsk@gmail.com","telephone":"+917826068853","address":{"@type":"PostalAddress","addressLocality":"Madurai","addressCountry":"IN"},"worksFor":{"@type":"Organization","name":"Elroi Software Solutions"},"alumniOf":"Karpagam College of Engineering","sameAs":["https://github.com/Vigneshwarrs","https://www.linkedin.com/in/vigneshwarrs"],"knowsAbout":["C#","ASP.NET Core","ASP.NET MVC","Web API","Entity Framework Core","SQL Server","Azure","NET MAUI","MongoDB","Express.js","React","Node.js"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Vigneshwaran S","jobTitle":".NET Developer","url":"https://vigneshwarrs.github.io/portfolio/","email":"mailto:vigneshwarrsk@gmail.com","telephone":"+917826068853","address":{"@type":"PostalAddress","addressLocality":"Madurai","addressCountry":"IN"},"worksFor":{"@type":"Organization","name":"Elroi Software Solutions"},"alumniOf":"Karpagam College of Engineering","sameAs":["https://github.com/Vigneshwarrs","https://www.linkedin.com/in/vigneshwarrs"],"knowsAbout":["C#",".NET","ASP.NET Core","ASP.NET MVC","Web API (REST)","Entity Framework Core","LINQ","SQL Server","Stored procedures","Azure Storage","Azure DevOps","RBAC",".NET MAUI","SQLite","MSIX","MVVM","React","TypeScript","MongoDB","Node.js","Java","Python","Prompt engineering","RAG","AI agents"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
@@ -42,7 +48,7 @@ header a.on{color:var(--tx);background:rgba(255,255,255,.1)}
 header a.cta{background:var(--tx);color:#10131c;font-weight:700}
 header button{border:1px solid var(--line)}
 .hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:12vh 6vw 7rem;position:relative}
-#hc{will-change:transform,opacity}
+#hc{will-change:transform,opacity;position:relative;isolation:isolate}#hc::before{content:"";position:absolute;inset:-46px -80px;background:radial-gradient(closest-side,rgba(7,10,18,.78),rgba(7,10,18,0));z-index:-1;pointer-events:none}.hero .sub,.hero .meta{text-shadow:0 1px 10px #000,0 0 3px #000}
 .status{display:inline-flex;align-items:center;gap:.55rem;font-size:.88rem;padding:.35rem .9rem;border:1px solid var(--line);border-radius:999px;background:var(--glass);margin-bottom:1.4rem}
 .status i{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.6);animation:pulse 2s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 9px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
@@ -52,7 +58,7 @@ header button{border:1px solid var(--line)}
 @keyframes up{to{transform:none}}
 .sub{font-size:clamp(1.1rem,2.2vw,1.5rem);color:var(--tx);max-width:34ch;margin:1.1rem auto 1.2rem;line-height:1.35}
 .proof{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;padding:0;margin:0 0 1.8rem}
-.proof li{font-size:.88rem;padding:.25rem .85rem;border-radius:999px;background:rgba(255,255,255,.08)}
+.proof li{font-size:.88rem;padding:.25rem .85rem;border-radius:999px;background:rgba(10,14,24,.78);border:1px solid var(--line)}
 .meta{font-size:.88rem;margin:1.4rem 0 0}
 .row{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:center}
 .btn{display:inline-block;padding:.85rem 1.5rem;border-radius:999px;font-weight:700;text-decoration:none;background:var(--tx);color:#10131c;transition:transform .35s var(--ease),background .2s;border:0}
@@ -60,7 +66,7 @@ header button{border:1px solid var(--line)}
 .btn.o{background:rgba(255,255,255,.08);color:var(--tx);border:1px solid var(--line)}
 .btn.o:hover{background:rgba(255,255,255,.15)}
 .btn[hidden]{display:none}
-.hint{position:absolute;bottom:calc(1.5rem + env(safe-area-inset-bottom,0px));left:0;right:0;text-align:center;font-size:.85rem;color:var(--mute);padding:0 1rem}
+.hint{text-shadow:0 1px 10px #000,0 0 4px #000;position:absolute;bottom:calc(1.5rem + env(safe-area-inset-bottom,0px));left:0;right:0;text-align:center;font-size:.85rem;color:var(--mute);padding:0 1rem}
 .hint .mob{display:none}.hint kbd{background:rgba(255,255,255,.08);border:1px solid var(--line);padding:.05rem .4rem;border-radius:6px;font:inherit;font-size:.85em}
 .sec{min-height:100vh;display:flex;align-items:center;padding:6rem 7vw}
 .sec.r{justify-content:flex-end}
@@ -82,7 +88,7 @@ details p{margin:.6em 0 0}
 .rv.in{opacity:1;transform:none;filter:none}
 .quick .sec,.quick .hero{min-height:0}.quick .hero{padding:7rem 6vw 3rem}.quick .sec{padding:2rem 6vw}.quick .sec,.quick .sec.r{justify-content:center}.quick .hint{display:none}
 .quick body,.quick{background:#0a0d17}
-@media(max-width:900px){.sec,.sec.r{align-items:flex-end;justify-content:center;padding:5rem 4vw 3rem}header a:not(.cta){display:none}.hint .desk{display:none}.hint .mob{display:inline}}
+.code-cap{font-size:.78rem;color:var(--mute);margin:.2rem 0 .4rem}.code{background:#0b1020;border:1px solid var(--line);border-radius:16px;padding:1rem 1.1rem;font:.78rem/1.6 ui-monospace,Menlo,Consolas,monospace;color:#d6dcf0;overflow:auto;white-space:pre;margin:.4rem 0 1rem}.code .k{color:#c4a7ff}.code .c{color:#7d869e}.code .s{color:#8fe3b0}.code .n{color:#ffb27a}.foot{position:relative;z-index:1;text-align:center;font-size:.85rem;color:var(--mute);padding:2rem 1rem 3rem}@media print{#gl,.bar,header,.hint,.skip,#mode,#hc::before{display:none!important}body{background:#fff!important;color:#000!important}.rv{opacity:1!important;transform:none!important;filter:none!important}.sec,.hero{min-height:0!important;display:block!important;padding:.6rem 0!important}.card{background:none!important;border:0!important;backdrop-filter:none!important;width:auto!important;padding:0!important;margin-bottom:.8rem}h1,h2,h3,p,li,a,span,summary{color:#000!important;background:none!important;-webkit-text-fill-color:#000!important;text-shadow:none!important}details{display:block}details>*{display:block!important}summary{display:none}h2{margin-top:.8rem}.chips span,.proof li{border:1px solid #bbb!important}.status,.btn{display:none!important}}html:not(.quick) #tourbtn{display:none!important}button.btn{font-family:inherit;font-size:1rem;cursor:pointer}@media(max-width:900px){.sec,.sec.r{align-items:flex-end;justify-content:center;padding:5rem 4vw 3rem}header a:not(.cta){display:none}.hint .desk{display:none}.hint .mob{display:inline}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{transition:none;transform:none;filter:none;opacity:1}.ch{animation:none;transform:none}.status i{animation:none}}
 </style>
 </head>
@@ -93,7 +99,7 @@ details p{margin:.6em 0 0}
 <header>
  <b>Vigneshwaran S</b>
  <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a>
- <button type="button" id="mode" aria-pressed="false">Quick view</button>
+ <button type="button" id="mode" aria-pressed="false">3D tour</button>
  <a class="cta" href="#contact">Contact</a>
 </header>
 <main>
@@ -101,18 +107,18 @@ details p{margin:.6em 0 0}
   <span class="status"><i></i>Open to remote .NET roles</span>
   <h1 id="name">Vigneshwaran S</h1>
   <p class="sub rv">.NET developer building enterprise web apps and offline-first desktop systems.</p>
-  <ul class="proof rv"><li>1.5+ years professional</li><li>50+ production defects resolved</li><li>Catalog load: 5 min → 5 s</li></ul>
-  <div class="row rv"><a class="btn" href="#contact">Contact me</a><a class="btn o" href="https://github.com/Vigneshwarrs" rel="noopener">GitHub</a><a class="btn o" href="https://www.linkedin.com/in/vigneshwarrs" rel="noopener">LinkedIn</a></div>
-  <p class="meta rv">Madurai, India · IST (UTC+5:30) · Open to remote roles with US and EU teams</p>
+  <ul class="proof rv"><li>2+ years experience</li><li>50+ production defects resolved</li><li>Catalog load: 5 min → 5 s</li></ul>
+  <div class="row rv"><a class="btn" href="mailto:vigneshwarrsk@gmail.com">Email me</a><a class="btn o" href="https://github.com/Vigneshwarrs" rel="noopener">GitHub</a><a class="btn o" href="https://www.linkedin.com/in/vigneshwarrs" rel="noopener">LinkedIn</a></div><p class="meta rv"><button type="button" class="btn o" id="tourbtn" style="margin-top:.4rem">Take the 3D tour</button></p>
+  <p class="meta rv">Madurai, India · Immediate for full-time · Authorized to work, no current US visa</p>
  </div>
  <div class="hint"><span class="desk">Scroll for the tour · drive into a glowing spot with <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> · or use Quick view</span><span class="mob">Scroll to explore</span></div>
  </section>
 
  <section class="sec" id="about"><div class="card rv">
   <h2>About</h2>
-  <p>I’m a .NET developer with 1.5+ years of professional experience building and maintaining enterprise web applications and an offline-first Windows desktop system in C#, ASP.NET Core/MVC, Web API, EF Core and SQL Server.</p>
+  <p>I’m a .NET developer with 2+ years of experience, building and maintaining enterprise web applications and an offline-first Windows desktop system in C#, ASP.NET Core/MVC, Web API, EF Core and SQL Server.</p>
   <p>At Elroi I resolved 50+ production defects on a loan-servicing platform of 20+ applications, closed a security gap (XSS fix, RBAC, token-based API validation), and cut load time on a 100K+ record catalog from 5 minutes to 5 seconds.</p>
-  <p>Open to remote .NET roles with teams in the US and EU.</p>
+  <p>I work daily with AI coding assistants (Cursor, Codex, GitHub Copilot) and am learning LLMs, RAG and AI agents.</p><p>Open to remote .NET roles with teams in the US and EU.</p>
  </div></section>
 
  <section class="sec r" id="skills"><div class="card rv">
@@ -123,7 +129,7 @@ details p{margin:.6em 0 0}
    <div class="item"><h3>Cloud and DevOps</h3><div class="chips"><span>Azure Storage</span><span>Azure WebJobs</span><span>Azure DevOps</span><span>Git</span><span>TFS</span><span>MSIX</span></div></div>
    <div class="item"><h3>Architecture and practice</h3><div class="chips"><span>MVVM</span><span>SOLID</span><span>Layered architecture</span><span>Offline-first sync</span><span>RBAC</span><span>Caching</span><span>Swagger/OpenAPI</span><span>Postman</span></div></div>
    <div class="item"><h3>Frontend</h3><div class="chips"><span>React.js</span><span>TypeScript</span><span>JavaScript</span><span>Bootstrap</span></div></div>
-   <div class="item"><h3>MERN stack</h3><div class="chips"><span>MongoDB</span><span>Express.js</span><span>React.js</span><span>Node.js</span><span>GUVI certification</span></div></div>
+   <div class="item"><h3>Also familiar</h3><div class="chips"><span>MERN: MongoDB</span><span>Express.js</span><span>React.js</span><span>Node.js</span><span>Java</span><span>Python</span><span>Prompt engineering</span><span>RAG</span><span>LLMs (learning)</span><span>AI agents (learning)</span><span>Cursor</span><span>Codex</span><span>GitHub Copilot</span></div></div>
   </div>
  </div></section>
 
@@ -145,10 +151,17 @@ details p{margin:.6em 0 0}
     </details>
    </article>
    <article class="item">
-    <div class="top"><h3>Student Application Management System</h3><span class="date">Apr – Jul 2025</span></div>
-    <p>Web system for managing student applications across multiple subjects, with role-based sign-in for Admin and Student users.</p>
-    <div class="chips"><span>ASP.NET MVC</span><span>C#</span><span>SQL Server</span><span>REST endpoints</span></div>
-    <details><summary>Details</summary><ul><li>Normalized database schema and stored procedures.</li><li>RESTful endpoints and role-based authentication.</li></ul></details>
+    <div class="top"><h3>ServiceMac</h3><span class="date">Jul 2025 – Present</span></div>
+    <p>Enterprise loan-servicing platform of 20+ integrated ASP.NET MVC applications. I’m a core contributor and resolve production issues through root-cause analysis.</p>
+    <div class="chips"><span>ASP.NET MVC</span><span>C#</span><span>SQL Server</span><span>Azure Storage</span><span>Azure DevOps</span><span>RBAC</span></div>
+    <details><summary>What I worked on</summary>
+     <ul>
+      <li><b>Production support:</b> resolved 50+ production issues and supported stable DEV → QA → release cycles on Azure DevOps, Git and TFS.</li>
+      <li><b>Pipelines:</b> document-processing pipelines on Azure Storage containers, WebJob ingestion and event-driven cache refresh.</li>
+      <li><b>Data:</b> refactored iterative SQL Server queries into recursive CTE stored procedures, speeding up queue-summary retrieval.</li>
+      <li><b>Security and compliance:</b> fixed an XSS/HTML-encoding vulnerability, added RBAC document-type permissions, and built centralized audit-trail logging across 4 enterprise portals.</li>
+     </ul>
+    </details>
    </article>
    <article class="item">
     <div class="top"><h3>More work</h3></div>
@@ -176,13 +189,16 @@ details p{margin:.6em 0 0}
    <div class="tl"><div class="top"><h3>B.Tech, Information Technology · Karpagam College of Engineering</h3><span class="date">2019 – 2023</span></div>
     <p>CGPA 9.0 / 10.</p></div>
    <div class="tl"><div class="top"><h3>Full Stack Development (MERN) · GUVI</h3><span class="date">Certification</span></div>
-    <p>Completed a full-stack program covering MongoDB, Express.js, React.js and Node.js.</p><!-- TODO: add your certificate link here, e.g. <p><a href="CERT-URL" rel="noopener" style="color:var(--a)">View certificate</a></p> --></div>
+    <p>Completed a full-stack program covering MongoDB, Express.js, React.js and Node.js.</p><p><a href="https://www.guvi.in/certificate?id=70BD3z311n0Ep5O258&amp;download=true" rel="noopener" style="color:var(--a)">View GUVI certificate</a></p></div>
   </div>
  </div></section>
 
  <section class="sec" id="contact"><div class="card rv">
   <h2>Let’s build something.</h2>
   <p>Looking for remote .NET developer roles. The fastest way to reach me is email or a call.</p>
+  <p><b>Availability:</b> immediate for full-time roles.</p>
+  <p><b>Work authorization:</b> authorized to work; no current US visa.</p>
+  <!-- TODO (to add as visible text): time-zone overlap with US hours. -->
   <div class="row" style="justify-content:flex-start">
    <a class="btn" href="mailto:vigneshwarrsk@gmail.com">Email me</a>
    <a class="btn o" href="tel:+917826068853">+91 78260 68853</a>
@@ -190,11 +206,12 @@ details p{margin:.6em 0 0}
    <a class="btn o" href="https://www.linkedin.com/in/vigneshwarrs" rel="noopener">LinkedIn</a>
    <a class="btn o" href="https://github.com/Vigneshwarrs" rel="noopener">GitHub</a>
    <!-- When your résumé PDF is ready: put it next to this file as resume.pdf and delete the word "hidden" -->
-   <a class="btn o" id="resume" href="resume.pdf" download hidden>Résumé (PDF)</a>
+   <a class="btn o" id="resume" href="resume.pdf" download hidden>Resume (PDF)</a>
   </div>
  </div></section>
 </main>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<footer class="foot">© 2026 Vigneshwaran S · Madurai, India · Built with HTML, CSS and Three.js</footer>
+
 <script>
 (function(){
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
@@ -214,10 +231,20 @@ addEventListener('scroll',()=>{const m=root.scrollHeight-innerHeight;bar.style.t
  const p=Math.min(1,scrollY/(innerHeight*.6));if(!reduce){hc.style.opacity=1-p;hc.style.transform=`translateY(${p*-50}px) scale(${1-p*.06})`}
  const i=Math.round(chapter());links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+(secs[i]||{}).id))},{passive:true});
 /* quick view: plain fast page for recruiters */
-const mode=$('#mode');mode.addEventListener('click',()=>{const q=root.classList.toggle('quick');mode.setAttribute('aria-pressed',q);mode.textContent=q?'Tour mode':'Quick view';setTimeout(measure,50);scrollTo(0,0)});
+const mode=$('#mode'),tourbtn=$('#tourbtn');
+let tourReady=0;
+function loadTour(){if(tourReady)return;tourReady=1;const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';sc.onload=()=>window.initTour&&window.initTour();sc.onerror=()=>root.classList.add('no3d');document.head.appendChild(sc)}
+function setMode(tour){root.classList.toggle('quick',!tour);mode.setAttribute('aria-pressed',String(tour));mode.textContent=tour?'Plain version':'3D tour';
+ try{localStorage.setItem('pref',tour?'tour':'plain')}catch(e){}
+ if(tour)loadTour();setTimeout(measure,50);scrollTo(0,0)}
+mode.addEventListener('click',()=>setMode(root.classList.contains('quick')));
+tourbtn.addEventListener('click',()=>setMode(true));
+const qv=new URLSearchParams(location.search).get('view');
+let pref=null;try{pref=localStorage.getItem('pref')}catch(e){}
+if(qv==='tour'||(!qv&&pref==='tour'))setMode(true);
 
-/* ---- 3D world ---- */
-try{
+/* ---- 3D world (loaded only when the tour is chosen) ---- */
+window.initTour=()=>{try{
 if(typeof THREE==='undefined')throw 0;
 const R=new THREE.WebGLRenderer({canvas:$('#gl'),antialias:true});
 R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;R.outputEncoding=THREE.sRGBEncoding;R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.05;
@@ -316,7 +343,7 @@ C.position.copy(sceneP).lerp(chase,dm);C.lookAt(LA.copy(tmp).lerp(cw,dm));
  if(!reduce){const w2=Math.max(0,1-Math.abs(cs-2)*1.3);blocks.forEach((b,k)=>{b.position.y=b.userData.y+Math.sin(t*1.8+k)*.07*w2;b.rotation.y+=dt*(.15+w2*1.2)*(k%2?1:-1)});
   tex.offset.y-=dt*.06;flag.rotation.y=Math.sin(t*3)*.3;win.material.emissiveIntensity=1.3+Math.sin(t*2.3)*.25;flies.rotation.y=t*.03;stars.rotation.y=t*.004;bulb.scale.setScalar(1+Math.sin(t*3)*.06);lamp.intensity=1.6+Math.sin(t*5)*.12}
  R.render(S,C)})();
-}catch(err){root.classList.add('no3d')}
+}catch(err){root.classList.add('no3d')}};
 })();
 </script>
 </body>
